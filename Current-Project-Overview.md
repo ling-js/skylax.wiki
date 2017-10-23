@@ -66,6 +66,7 @@ see Appendix A.
    - data format conversion + map cropping: [go-gdal](https://github.com/ksshannon/go-gdal)
    - caching: [go-cache](https://github.com/patrickmn/go-cache) and/or [groupcache](https://github.com/golang/groupcache)
    - (...)
+ - Docker
  - (...)
 
 ## Risks:
