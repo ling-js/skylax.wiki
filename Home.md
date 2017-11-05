@@ -76,4 +76,4 @@ see Appendix A.
 - Implementation of **F01080** still TBD
 
 ## Appendix A:
-[functionaleanforderungen.pdf](https://github.com/ling-js/skylax/files/1405393/functionaleanforderungen.pdf)
+[functionaleanforderungen.pdf](https://github.com/ling-js/skylax/files/1444286/functionaleanforderungen_v02.pdf)
